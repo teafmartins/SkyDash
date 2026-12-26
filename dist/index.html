@@ -1,7 +1,7 @@
-<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#153a4a"><title>SkyDash</title><link rel="stylesheet" href="style.css"></head><body>
-<main id="game"><canvas id="world" aria-label="Percurso de SkyDash"></canvas>
-<header><div class="brand"><span class="paw">✦</span> SKY<span>DASH</span></div><div class="hud"><div><small>PONTOS</small><strong id="score">0</strong></div><div><small>BISCOITOS</small><strong id="treats">0</strong></div><button id="pause" aria-label="Pausa">Ⅱ</button></div></header>
-<div id="speed"><span></span></div>
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#153a4a"><title>SkyDash</title><link rel="stylesheet" href="style.css?v=3"></head><body>
+<main id="game"><audio id="music" src="sky-theme.mp3" preload="none" loop></audio><canvas id="world" aria-label="Percurso de SkyDash"></canvas>
+<header><div class="brand"><span class="paw">✦</span> SKY<span>DASH</span></div><div class="hud"><div><small>PONTOS</small><strong id="score">0</strong></div><div><small>BISCOITOS</small><strong id="treats">0</strong></div><button id="sound" aria-label="Desligar música">♫</button><button id="pause" aria-label="Pausa">Ⅱ</button></div></header>
+<div id="zone" aria-live="polite"></div><div id="speed"><span></span></div>
 <section id="overlay" class="overlay"><div class="panel"><div class="eyebrow">A aventura começa aqui</div><h1>Sky<span>Dash</span></h1><p id="subtitle">Quatro patas, um caminho sem fim.<br>Apanha biscoitos e escapa aos obstáculos!</p><canvas id="portrait" width="220" height="160" aria-label="Sky, terrier tricolor"></canvas><div class="record">🏆 Recorde <b id="best">0</b></div><button id="start" class="primary">JOGAR</button><div class="hint">Desliza para os lados, para cima ou para baixo.<br>No computador, usa as setas.</div></div></section>
 <div id="controls" aria-label="Controlos"><button data-act="left" aria-label="Esquerda">‹</button><button data-act="jump" aria-label="Saltar">↑</button><button data-act="slide" aria-label="Baixar">↓</button><button data-act="right" aria-label="Direita">›</button></div>
-<div id="toast" aria-live="polite"></div></main><script src="game.js?v=2"></script></body></html>
+<div id="toast" aria-live="polite"></div></main><script src="game.js?v=3"></script></body></html>
